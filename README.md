@@ -1,3 +1,11 @@
+# Entertainment & Anime Streaming Resources
+
+Discover entertainment and anime platforms:
+
+- 🎬 **CinemaBox:** https://cinemabox.me
+- 🍥 **Gogoanimez:** https://gogoanimez.se
+
+Explore movies, TV shows, web series and anime resources in one place.
 
 ## Recommended Streaming Websites
 
